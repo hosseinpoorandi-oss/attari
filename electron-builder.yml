@@ -1,0 +1,22 @@
+appId: ir.dastaviz.attari
+productName: Attari Dastaviz
+directories:
+  output: release
+  buildResources: build
+files:
+  - dist/**
+  - dist-electron/**
+  - package.json
+asar: true
+win:
+  target:
+    - target: nsis
+      arch: [x64]
+  artifactName: Attari-Dastaviz-Setup-${version}.${ext}
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  shortcutName: Attari Dastaviz
+  deleteAppDataOnUninstall: false
